@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Victor Young · AI Solution Developer</title>
+  <meta name="description" content="Victor Young builds AI-assisted tools, automations and integrations for small teams. Based in Panamá, working remote.">
+  <meta name="color-scheme" content="light dark">
+  <meta property="og:title" content="Victor Young · AI Solution Developer">
+  <meta property="og:description" content="AI-assisted tools, automations and integrations for small teams.">
+  <meta property="og:url" content="https://uchija447.github.io/">
+  <meta property="og:image" content="https://uchija447.github.io/assets/glance-overview.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,500&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.2/src/regular/style.css">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    // Decide before first paint whether the intro plays, so the page never flashes.
+    (function () {
+      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var seen = false;
+      try { seen = sessionStorage.getItem('introSeen') === '1'; } catch (e) {}
+      if (!reduce && !seen) document.documentElement.classList.add('intro-on');
+    })();
+  </script>
+</head>
+<body>
+  <!-- Intro: the monogram draws itself, fills in, the name slides out, then the curtain lifts. -->
+  <div class="intro" id="intro" aria-hidden="true">
+    <div class="intro-lines"><span></span><span></span><span></span></div>
+    <div class="intro-logo">
+      <svg class="mark mark-draw" viewBox="0 0 72 56" fill="none">
+        <path pathLength="1" d="M6 8 L22 46 L38 8 L50 28 L62 8" />
+        <path pathLength="1" d="M50 28 L50 50" />
+      </svg>
+      <span class="intro-word"><span>Victor Young</span></span>
+    </div>
+  </div>
+
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top" aria-label="Victor Young, home" data-i18n-attr="aria-label:nav.home">
+        <svg class="mark" viewBox="0 0 72 56" fill="none" aria-hidden="true">
+          <path d="M6 8 L22 46 L38 8 L50 28 L62 8" />
+          <path d="M50 28 L50 50" />
+        </svg>
+        <span>Victor Young</span>
+      </a>
+      <nav class="nav-links" aria-label="Main" data-i18n-attr="aria-label:nav.label">
+        <a href="#work" data-i18n="nav.work">Work</a>
+        <a href="#experience" data-i18n="nav.experience">Experience</a>
+        <div class="lang" role="group" aria-label="Language" data-i18n-attr="aria-label:nav.language">
+          <button type="button" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" data-lang="es" aria-pressed="false">ES</button>
+        </div>
+        <a class="btn btn-dark btn-sm" href="#contact"><span data-i18n="cta.contact">Get in touch</span> <i class="ph ph-arrow-right" aria-hidden="true"></i></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <div class="who reveal">
+        <div class="who-tile">
+          <svg class="mark" viewBox="0 0 72 56" fill="none" aria-hidden="true">
+            <path d="M6 8 L22 46 L38 8 L50 28 L62 8" />
+            <path d="M50 28 L50 50" />
+          </svg>
+        </div>
+        <div>
+          <p class="who-name">Victor Young</p>
+          <p class="who-meta" data-i18n="hero.meta">AI agents, automation and integrations</p>
+        </div>
+      </div>
+
+      <h1 class="reveal" data-i18n="hero.title">AI Solution Developer</h1>
+      <p class="lead reveal" data-i18n="hero.lead">I build AI-assisted tools, automations and integrations that take repetitive work off small teams.</p>
+
+      <dl class="facts reveal">
+        <div><dt data-i18n="facts.focus">Focus</dt><dd data-i18n="facts.focusValue">AI agents and workflow automation</dd></div>
+        <div><dt data-i18n="facts.location">Location</dt><dd data-i18n="facts.locationValue">Panamá, remote</dd></div>
+        <div><dt data-i18n="facts.availability">Availability</dt><dd data-i18n="facts.availabilityValue">Open to new roles</dd></div>
+        <div><dt data-i18n="facts.experience">Experience</dt><dd data-i18n="facts.experienceValue">5 years in IT</dd></div>
+        <div class="facts-stack">
+          <dt>Stack</dt>
+          <dd>
+            <ul class="chips">
+              <li data-i18n="facts.agents">AI coding agents</li>
+              <li>Swift</li>
+              <li>Flutter</li>
+              <li>Dart</li>
+              <li>SQL</li>
+              <li>HTML</li>
+              <li>Windows Server</li>
+              <li>Active Directory</li>
+            </ul>
+          </dd>
+        </div>
+      </dl>
+
+      <div class="cta-row reveal">
+        <a class="btn btn-dark" href="#work"><span data-i18n="cta.work">See my work</span> <i class="ph ph-arrow-down" aria-hidden="true"></i></a>
+        <a class="btn btn-ghost" href="#contact" data-i18n="cta.contact">Get in touch</a>
+      </div>
+    </section>
+
+    <section class="work wrap" id="work">
+      <h2 class="reveal" data-i18n="work.title">Selected work</h2>
+
+      <article class="feature reveal">
+        <figure class="feature-shot">
+          <img src="assets/glance-overview.jpg" width="1400" height="910" alt="Glance overview on macOS: open windows arranged in a stable grid, with the desktop number in the top-left corner. Window contents are blurred for privacy." data-i18n-attr="alt:glance.alt" loading="lazy">
+        </figure>
+        <div class="feature-body">
+          <h3>Glance</h3>
+          <p data-i18n="glance.body">A native macOS replacement for Mission Control. I found the paid app I used too slow and too disorganized, so I built my own.</p>
+          <ul class="points">
+            <li><i class="ph ph-hand-arrow-up" aria-hidden="true"></i><span data-i18n="glance.p1">Opens with the four-finger swipe, using the private multitouch framework</span></li>
+            <li><i class="ph ph-lightning" aria-hidden="true"></i><span data-i18n="glance.p2">Switches windows instantly, with no animation</span></li>
+            <li><i class="ph ph-list-numbers" aria-hidden="true"></i><span data-i18n="glance.p3">Keeps a stable window order that only changes when you drag</span></li>
+            <li><i class="ph ph-toolbox" aria-hidden="true"></i><span data-i18n="glance.p4">Adds tools: screenshots to clipboard, keep awake and quit on close</span></li>
+          </ul>
+          <ul class="tags">
+            <li>Swift</li><li>AppKit</li><li>SwiftUI</li><li>ScreenCaptureKit</li>
+          </ul>
+          <a class="link" href="https://github.com/uchija447" rel="noopener"><span data-i18n="glance.source">Source on GitHub</span> <i class="ph ph-arrow-up-right" aria-hidden="true"></i></a>
+        </div>
+      </article>
+
+      <div class="duo">
+        <article class="tile tile-tint reveal">
+          <i class="ph ph-device-mobile tile-icon" aria-hidden="true"></i>
+          <h3 data-i18n="members.title">Members platform</h3>
+          <p data-i18n="members.body">A members web application plus Flutter apps for Android and iOS, backed by SQL. Built while leading IT at SSYC.</p>
+          <ul class="tags"><li>Flutter</li><li>Dart</li><li>SQL</li></ul>
+        </article>
+        <article class="tile tile-dark reveal">
+          <i class="ph ph-shield-check tile-icon" aria-hidden="true"></i>
+          <h3 data-i18n="remote.title">Secure remote office</h3>
+          <p data-i18n="remote.body">Remote desktop access with Active Directory, shared drives and least-privilege permissions for a veterinary clinic.</p>
+          <ul class="tags"><li>Windows Server 2019</li><li>Active Directory</li><li>RDP</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="experience wrap" id="experience">
+      <h2 class="reveal" data-i18n="exp.title">Experience</h2>
+      <ol class="timeline">
+        <li class="reveal">
+          <p class="when" data-i18n="exp.mr.when">Feb 2025 - Now</p>
+          <div>
+            <h3 data-i18n="exp.mr.role">AI Solution Developer</h3>
+            <p class="where" data-i18n="exp.mr.where">Servicios M&amp;R Commerce, freelance, remote</p>
+            <p data-i18n="exp.mr.body">Maintain and improve the business website, and build small AI-assisted features and scripts with coding agents.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <p class="when" data-i18n="exp.ssyc.when">May 2024 - Jan 2025</p>
+          <div>
+            <h3 data-i18n="exp.ssyc.role">IT Lead and Software Developer</h3>
+            <p class="where">SSYC S.A., Panamá</p>
+            <p data-i18n="exp.ssyc.body">Led IT support and incident response, and built the members web app and its mobile apps.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <p class="when" data-i18n="exp.vet.when">Dec 2022 - Oct 2026</p>
+          <div>
+            <h3 data-i18n="exp.vet.role">Freelance IT Services</h3>
+            <p class="where" data-i18n="exp.vet.where">Centro Veterinario Panamá, remote</p>
+            <p data-i18n="exp.vet.body">Maintained Windows Server 2019, hardware and the internal network, and set up secure remote access.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <p class="when" data-i18n="exp.suq.when">Dec 2021 - May 2024</p>
+          <div>
+            <h3 data-i18n="exp.suq.role">IT Lead</h3>
+            <p class="where">Grupo Suquimsa, Panamá</p>
+            <p data-i18n="exp.suq.body">Sole IT and systems person: infrastructure, inventory, device maintenance and daily support.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="contact wrap" id="contact">
+      <div class="contact-card reveal">
+        <h2 data-i18n="contact.title">Got a process that eats hours every week?</h2>
+        <p data-i18n="contact.body">Tell me about it. I will tell you honestly whether automation or AI is worth it.</p>
+        <div class="cta-row">
+          <a class="btn btn-light" href="mailto:victoryoung2332@gmail.com"><i class="ph ph-envelope-simple" aria-hidden="true"></i> Email</a>
+          <a class="btn btn-outline" href="https://www.linkedin.com/in/victor-young-0a1060231/" rel="noopener"><i class="ph ph-linkedin-logo" aria-hidden="true"></i> LinkedIn</a>
+          <a class="btn btn-outline" href="https://github.com/uchija447" rel="noopener"><i class="ph ph-github-logo" aria-hidden="true"></i> GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <p>&copy; 2026 Victor Young</p>
+    <p data-i18n="footer.note">Built with AI coding agents, directed and reviewed by me.</p>
+  </footer>
+
+  <script src="i18n.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
